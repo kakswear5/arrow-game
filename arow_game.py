@@ -56,7 +56,8 @@ while player_y < 700:
         if player_x <650:
             player_x += 4 
 
-    player_y += 5
+    player_y += 2
+    pygame.display.update()
     sleep(0.05)    
 
 
